@@ -1,0 +1,40 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "4173",
+        "--strictPort"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5173",
+        "--strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "app",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd mobile && C:\\src\\flutter\\bin\\flutter.bat run -d web-server --web-port 8090 --dart-define=SUPABASE_URL=https://msrezrfltepuxixzbhzz.supabase.co --dart-define=SUPABASE_ANON_KEY=sb_publishable_kuKITK42GWpbx6JSrCpjrQ_GTlpzu9e"
+      ],
+      "port": 8090
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Supabase (dados, login e Realtime) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="wguard_app"
+        android:label="W-Guard"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
